@@ -1,0 +1,32 @@
+{
+  "name": "miniblog-api",
+  "version": "1.0.0",
+  "description": "API REST para gestionar autores y posts (MiniBlog - DevSpark)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "jest --runInBand",
+    "db:setup": "node src/db/setup.js",
+    "db:seed": "node src/db/seed.js"
+  },
+  "keywords": [
+    "express",
+    "postgres",
+    "rest",
+    "api"
+  ],
+  "author": "DevSpark",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.11.5",
+    "swagger-ui-express": "^5.0.1",
+    "yamljs": "^0.3.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
